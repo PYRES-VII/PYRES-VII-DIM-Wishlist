@@ -1,0 +1,87 @@
+title:PYRES Shopping List -> General PvE Niche Weapons
+description:A short list of my personal exotic favorites and their niche roll in the PvE sandbox to compliment Aegis's D2 series of wishlists.
+
+
+// Edge of Concurrence
+//notes:Alternative to Cloudstrike {niche priority} - Role: energy offensive glaive + special tick damage + general buff. Special burst exotic + movement. tags:pvp
+dimwishlist:item=542203595&perks=2364577709,1065371964,844190854,1067908860
+dimwishlist:item=542203595&perks=2364577709,1807273211,844190854,1067908860
+dimwishlist:item=542203595&perks=2364577709,550838496,844190854,1067908860
+
+
+// Cloudstrike - Cloudstrike (pvp)
+//notes: //Cloudstrike
+//notes:Alternative to Edge of Concurrence {niche priority} - Role: energy special sniper + bolt-charge and Stormbringer/Mortal Polarity bolt. Special sustained damage exotic + zone control. tags:pvp
+dimwishlist:item=2603483885&perks=1840239774,1431678320,3117514172,990298390
+
+
+// The Last Word
+//notes:Alternative to Forerunner {niche priority} - Role: exotic primary + LP interaction. tags:pvp
+dimwishlist:item=1364093401&perks=4090651448,3142289711,1866048759,3917450714
+
+
+// Ager's Scepter
+//notes:Alternative to Area-Denial GL's {niche priority} - Role: exotic energy special + crowd control. Free roam exotic.
+dimwishlist:item=1833195496&perks=839105230,3868766766,1218765758,990298390
+
+
+// Wavesplitter
+//notes:Alternative to Ager's Scepter {niche priority} - Role: exotic anti-champion special niche + ammo generator. Crowd control.
+dimwishlist:item=1852863732&perks=1392496348,2680121939,2306441428,4259401308
+
+
+// Forerunner
+//notes:Alternative to The Last Word {niche priority} - Role: exotic special + LP interaction. Special kinetic grenade + movement. tags:pvp
+dimwishlist:item=2179048386&perks=1482024992,3230963543,2795311559,3326204863
+
+
+// Cull's Shadow
+//notes:Alternative to Bastion {niche priority} - Role: exotic melee interaction with melee exotics + corruption and crowd control.
+dimwishlist:item=2200470033&perks=1980732122,1840239774,1561002382,695800688,1067908860
+
+
+// Witherhoard
+//notes:Alternative to Area-Denial GL's {niche priority} - Role: exotic special unique pool area denial. Roam exotic + universal unique debuff application.
+dimwishlist:item=2357297366&perks=3809316345,1996142143,745965939,3465198467
+
+
+// Vexcalibur
+//notes:Alternative to Edge of Action {low priority} - Role: energy support glaive + construct destroyer. Free void overshield and damage resistance to all. tags:pvp
+dimwishlist:item=3118061005&perks=594346985,3142289711,2171805903,1067908860
+dimwishlist:item=3118061005&perks=594346985,1087426260,2171805903,1067908860
+dimwishlist:item=3118061005&perks=594346985,1431678320,2171805903,1067908860
+dimwishlist:item=3118061005&perks=580685494,3142289711,2171805903,1067908860
+dimwishlist:item=3118061005&perks=580685494,1087426260,2171805903,1067908860
+dimwishlist:item=3118061005&perks=580685494,1431678320,2171805903,1067908860
+
+
+// The Chaperone
+//notes:Alternative to Duality {niche priority} - Role: exotic burst special and fast death + movement. tags:pvp
+dimwishlist:item=3413860062&perks=3250034553,3142289711,1658733671,990298390
+
+
+// Lord of Wolves
+//notes:Alternative to Slayer's Fang {niche priority} - Role: exotic burst special + scorch application.
+dimwishlist:item=3413860063&perks=3661387068,2420895100,299272945,3465198467
+
+
+// Fighting Lion
+//notes:Alternative to Alethonym {niche priority} - Role: Volatile application and Stasis + Rasputin's Reprisal synergy.
+dimwishlist:item=3549153978&perks=3809316345,3492396210,2003108620,1067908860
+
+
+// The Prospector
+//notes:Alternative to Xenophage {niche priority} - Role: construct damage and ad clear.
+dimwishlist:item=3549153979&perks=1478423395,1771897777,4267945040,990298390
+
+
+// Legend of Acrius
+//notes:Alternative to Parasite {low priority} - Role: exotic burst heavy CQC.
+dimwishlist:item=3580904580&perks=202670084,3142289711,1650852150,4259401308
+
+
+// Buried Bloodline
+//notes:Alternative to Collective Obligation {niche priority} - Role: exotic special + free Devour for all classes.
+dimwishlist:item=3886719505&perks=981914802,3230963543,571791574,990298390
+
+
